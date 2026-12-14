@@ -117,6 +117,18 @@ Het cijfer voor het eindonderzoek is 20% van het totaalcijfer voor het natuurkun
 
 In het practicum heb je de spectraallijnen van een bepaalde stof bepaald. Maar we hebben nog veel meer materialen (Cd, Na, Hg, He, Ne, Xe ...) waar je de spectraallijnen van kunt bepalen. Daarnaast kun je kiezen voor verschillende gratings, of het experiment uitvoeren met een cd-tje of met een prisma. Hoe ziet zichtbaar licht er uit of een LED? Met andere woorden: gebruik de kennis die je hebt opgedaan bij spectroscopie om je eigen onderzoek vorm te geven.
 
+**Thermo**
+
+
+Als je kiest voor een thermoproef, dan kun je denken aan een van de onderstaande experimenten:
+- Oploswarmte van zout (nog niet gedaan, uitbreiden)
+- Methoden voor bepaling van $T_0$ vergelijken.
+- Soortelijke warmte van een stof als functie van $T$
+- Grootte van luchtbellen als functie van $p$ in een waterkolom
+
+Die zijn niet in detail beschreven en je zal dus iets meer literatuuronderzoek moeten doen.
+
+
 <!-- [**Soortelijke warmte van een stof:**]()
 
 De soortelijke warmte van een stof is een stofeigenschap. Echter de soortelijke warmte van een stof hangt wel af van de temperatuur. Op basis van de soortelijke warmte (als functie van de temperatuur) kun je ook de Einsteintemperatuur bepalen. Om dat te kunnen doen ga je aan de slag met vloeibaar stikstof, waarin je een bekend metaal onderdompelt en vervolgens weer opwarmt. Hoe verschillen die materialen van elkaar, en hoe gedragen die materialen zich als functie van de temperatuur? Dat zijn zomaar een paar vragen waar je antwoord op kunt zoeken.
@@ -137,18 +149,18 @@ Regendruppels... je wordt er nat van. Maar, ze bieden ook een prachtige onderzoe
 
 De elasticiteitsmodulus is een belangrijk stofeigenschap. Een goed begrip van de elasticiteitsmodulus geeft ons de mogelijkheid om sterkere bruggen / gebouwen te bouwen omdat het aangeeft hoe ‘makkelijk’ het is om een materiaal te vervormen. In dit onderzoek kun je de elasticiteitsmodulus van een materiaal op diverse manieren bepalen. -->
 
-[**K-40**](./K40.md)
+<!-- [**K-40**](./K40.md)
 
-Radioactiviteit wordt wel eens gemeten in aantal bananen. In bananen zit namelijk een verhoogde concentratie Kalium-40, een radioactief isotoop van Kalium. In dit experiment kun je onderzoek doen naar de activiteit van een banaan, maar ook aan de slag met K-CL, een zout waarin een klein percentage K-40 aanwezig is. Houdt papier de straling tegen? Zo ja, hoeveel?
+Radioactiviteit wordt wel eens gemeten in aantal bananen. In bananen zit namelijk een verhoogde concentratie Kalium-40, een radioactief isotoop van Kalium. In dit experiment kun je onderzoek doen naar de activiteit van een banaan, maar ook aan de slag met K-CL, een zout waarin een klein percentage K-40 aanwezig is. Houdt papier de straling tegen? Zo ja, hoeveel? -->
 
-[**Slingers**](./Slingers.md)
+<!-- [**Slingers**](./Slingers.md)
 
 Geef een slinger aan je onderzoek...
 
 
 [**De val/slinger opstelling**](link hier)
 
-Bij de bepaling van $g$ heb je een opstelling gebruikt die voor nog veel meer experimenten gebruikt kan worden. Hoe hangt de periode van een slinger af van bijvoorbeeld de beginhoek? Kunnen we $g$ ook bepalen met een pingpongbal? Of wat is de wrijvingscoëfficiënt van een voorwerp door het te laten vallen en de beweging in kaart te brengen? Zo maar wat vragen die beantwoord kunnen worden met deze opstelling.
+Bij de bepaling van $g$ heb je een opstelling gebruikt die voor nog veel meer experimenten gebruikt kan worden. Hoe hangt de periode van een slinger af van bijvoorbeeld de beginhoek? Kunnen we $g$ ook bepalen met een pingpongbal? Of wat is de wrijvingscoëfficiënt van een voorwerp door het te laten vallen en de beweging in kaart te brengen? Zo maar wat vragen die beantwoord kunnen worden met deze opstelling. -->
 
 <!-- [**Muziek**](link hier)
 
