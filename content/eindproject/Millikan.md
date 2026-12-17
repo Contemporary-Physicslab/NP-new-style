@@ -95,7 +95,7 @@ Kloppen al deze waardes? ga dit na.
 ## Voorbereiding
 Bereken als onderdeel van de voorbereiding in welke intervallen de looptijden ongeveer moeten liggen opdat de lading van het druppeltje kleiner is dan ongeveer 10 elektronladingen.
 
-Bepaal voor een aantal druppeltjes de looptijden en bereken hieruit hun ladingen $q$. Pas, indien nodig, de correctie op de wet van Stokes toe. De constante die daarbij een rol speelt heeft een waarde van ongeveer $8.2\cdot10^1$ Nm$^{-1}$.
+Bepaal voor een aantal druppeltjes de looptijden en bereken hieruit hun ladingen $q$. Pas, indien nodig, de correctie op de wet van Stokes toe. De constante die daarbij een rol speelt heeft een waarde van ongeveer $80 \textrm{μm} \cdot \textrm{hPa}$.
 
 Bereken $e$ uit de gevonden ladingen. Doe dit bijvoorbeeld grafisch.
 Bedenk hierbij dat $q = ne$ met $n$ geheeltallig, zodat $q$ uitgezet tegen $n$ een rechte lijn moet opleveren door de oorsprong. Om deze rechte te vinden zet men verticaal de gevonden $q$-waarden uit en horizontaal $n$. Alle punten ($n$,$q$) in het vlak zijn mogelijke punten van deze rechte. Trek door de oorsprong een rechte zodat zo goed mogelijk is voldaan aan $q = ne$. Uit de richtingscoëfficiënt van deze lijn volgt $e$. 
