@@ -118,6 +118,9 @@ V_po = np.array([4.4, 4.5, 5.3, 6.8, 7.2, 9.3, 9.4, 11.6, 13.9, 14.6, 16.9, 18.9
 m_po = np.array([3.40, 3.56, 3.95, 5.30, 5.57, 7.15, 7.36, 9.06, 10.89, 11.57, 13.38, 14.9 ]) #g
 ```
 
+## Tracker
+Van de oliedruppels willen jullie waarschijnlijk meerdere dingen bepalen, waaronder de snelheid. Deze snelheid kun je bepalen door de oliedruppel te filmen. Om de video's om te zetten naar bruikbare data kan trackingsoftware gebruikt worden. Er zijn hier veel opties voor, maar degene die goed werkt voor dit experiment is [Tracker](https://opensourcephysics.github.io/tracker-website/).
+
 ## Brownian motion
 
 https://doi.org/10.1119/5.0139098
