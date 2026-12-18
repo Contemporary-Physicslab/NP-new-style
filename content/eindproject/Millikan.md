@@ -95,7 +95,7 @@ Kloppen al deze waardes? ga dit na.
 ## Voorbereiding
 Bereken als onderdeel van de voorbereiding in welke intervallen de looptijden ongeveer moeten liggen opdat de lading van het druppeltje kleiner is dan ongeveer 10 elektronladingen.
 
-Bepaal voor een aantal druppeltjes de looptijden en bereken hieruit hun ladingen $q$. Pas, indien nodig, de correctie op de wet van Stokes toe. De constante die daarbij een rol speelt heeft een waarde van ongeveer $8.2\cdot10^1$ Nm$^{-1}$.
+Bepaal voor een aantal druppeltjes de looptijden en bereken hieruit hun ladingen $q$. Pas, indien nodig, de correctie op de wet van Stokes toe. De constante die daarbij een rol speelt heeft een waarde van ongeveer $80 \textrm{μm} \cdot \textrm{hPa}$.
 
 Bereken $e$ uit de gevonden ladingen. Doe dit bijvoorbeeld grafisch.
 Bedenk hierbij dat $q = ne$ met $n$ geheeltallig, zodat $q$ uitgezet tegen $n$ een rechte lijn moet opleveren door de oorsprong. Om deze rechte te vinden zet men verticaal de gevonden $q$-waarden uit en horizontaal $n$. Alle punten ($n$,$q$) in het vlak zijn mogelijke punten van deze rechte. Trek door de oorsprong een rechte zodat zo goed mogelijk is voldaan aan $q = ne$. Uit de richtingscoëfficiënt van deze lijn volgt $e$. 
@@ -117,6 +117,9 @@ m_so = np.array([3.48, 5.56, 5.36, 5.20, 5.00, 4.73, 4.54, 4.36, 4.12, 3.94, 3.8
 V_po = np.array([4.4, 4.5, 5.3, 6.8, 7.2, 9.3, 9.4, 11.6, 13.9, 14.6, 16.9, 18.9]) #mL
 m_po = np.array([3.40, 3.56, 3.95, 5.30, 5.57, 7.15, 7.36, 9.06, 10.89, 11.57, 13.38, 14.9 ]) #g
 ```
+
+## Tracker
+Van de oliedruppels willen jullie waarschijnlijk meerdere dingen bepalen, waaronder de snelheid. Deze snelheid kun je bepalen door de oliedruppel te filmen. Om de video's om te zetten naar bruikbare data kan trackingsoftware gebruikt worden. Er zijn hier veel opties voor, maar degene die goed werkt voor dit experiment is [Tracker](https://opensourcephysics.github.io/tracker-website/).
 
 ## Brownian motion
 
